@@ -45,6 +45,7 @@ My research develops human-centered AI and visual analytics for biomedical disco
 </div>
 
 ## News
+- **[Dec 1, 2026]**: My two corresponding papers ([1] The Personalization Mirage: How LLMs Fabricate User Profiles, and Why Self-Monitoring Misleads; [2] Are LLMs Ready for Scientific Discovery? A Capability-Oriented Benchmark for AI Scientists) have been accepted for AAAI 2027! Congrats teams!
 - **[Sept 22, 2026]**: Our paper (Are Agents Ready to Teach? A Multi-Stage Benchmark for Real-World Teaching Workflows) has been accepted for NeurIPS 2026! Congrats team!
 - **[Sept 22, 2026]**: 🏅 Our paper (CellPrism) won the IEEE VIS'26 Best Paper Award. Congrats team (Independent corresponding author)!
 - **[July, 2026]**: Our two papers (CellPrism and VeriLLMed) have been accepted for IEEE VIS 2026! Congrats to the two amazing teams! I am the corresponding author of CellPrism.

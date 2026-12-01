@@ -1,24 +1,10 @@
 main:
-  - title: "The Personalization Mirage: How LLMs Fabricate User Profiles, and Why Self-Monitoring Misleads"
-    authors: Yushi Sun, Yanjie Zhang, <strong>Rui Sheng*</strong>
-    conference_short: Under review
-    conference: Under review. (Corresponding Author)
-    image: ./assets/img/Mirage.png
-    pdf: https://huggingface.co/papers/2608.04570
-    
   - title: "TACT: Taxonomy-Aligned Post-Training for Pedagogically Adaptive English Tutoring"
     authors: Dongjie Yang, Siyan Lin, Leixian Shen, <strong>Rui Sheng</strong>, Huamin Qu, Zixin Chen
     conference_short: Under review
     conference: Under review.
     image: ./assets/img/TACT.png
     pdf: https://arxiv.org/pdf/2608.03952
-    
-  - title: "Are LLMs Ready for Scientific Discovery? A Capability-Oriented Benchmark for AI Scientists"
-    authors: Chuhan Shi, Xiaoquan Ren, Sicheng Song, Haobo Li, <strong>Rui Sheng*</strong>, Yushi Sun*
-    conference_short: Under review
-    conference: Under review. (Corresponding Author)
-    image: ./assets/img/SDABench.png
-    pdf: https://arxiv.org/pdf/2607.11079
 
   - title: "InconLens: Interactive Visual Diagnosis of Behavioral Inconsistencies in LLM-based Agentic Systems"
     authors: Shuo Yan, Xiaolin Wen, Shaolun Ruan, Yanjie Zhang, Jiaming Mi, Yushi Sun, Huamin Qu, <strong>Rui Sheng*</strong>

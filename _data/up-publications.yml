@@ -1,4 +1,11 @@
 main:
+  - title: "CareHarness: A Biopsychosocial Clinical Reasoning Harness for Longitudinal Healthcare Agents"
+    authors: <strong>Rui Sheng+<strong>, Yangliduo Lai+, Yanjie Zhang, Wenshuo Zhang, Zixin Chen, Yanna Lin, Chuhan Shi, Yushi Sun
+    conference_short: Under review
+    conference: Under review.
+    image: ./assets/img/CareHarness.png
+    pdf: https://arxiv.org/abs/2612.03330
+    
   - title: "TACT: Taxonomy-Aligned Post-Training for Pedagogically Adaptive English Tutoring"
     authors: Dongjie Yang, Siyan Lin, Leixian Shen, <strong>Rui Sheng</strong>, Huamin Qu, Zixin Chen
     conference_short: Under review

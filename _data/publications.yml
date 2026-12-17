@@ -32,7 +32,10 @@ main:
     conference: ACM UIST, 2026.
     image: ./assets/img/MolecularCanvas.png
     pdf: https://arxiv.org/abs/2608.00393
-    video: https://www.youtube.com/watch?v=MOzOEyVhINI
+    resources:
+    - kind: video
+      label: Video
+      url: video: https://www.youtube.com/watch?v=MOzOEyVhINI
     
   - title: "CellPrism: A Visual Analytics System for Exploring AI-Driven Virtual Cells in Drug Discovery"
     authors: Chuhan Shi, Zijian Guo, Zelin Zang, Chengbo Zheng, Ding Ding, <strong>Rui Sheng*</strong>
@@ -40,7 +43,10 @@ main:
     conference: IEEE VIS, 2026, <strong>Corresponding Author</strong>, (🏅<span style="color:red">IEEE VIS'26 Best Paper Award, top 1%</span>).
     image: ./assets/img/CellPrism.png
     pdf: https://arxiv.org/abs/2608.01669
-    video: https://www.youtube.com/watch?v=CRSSEcECC7U
+    resources:
+    - kind: video
+      label: Video
+      url: https://www.youtube.com/watch?v=CRSSEcECC7U
     
   - title: "VeriLLMed: Interactive Visual Debugging of Medical Large Language Models with Knowledge Graphs"
     authors: Yurui Xiang, Xingyi Mao, <strong>Rui Sheng</strong>, Zixin Chen, Zelin Zang, Yuyang Wu, Haipeng Zeng, Huamin Qu, Yushi Sun, Yanna Lin
@@ -48,6 +54,10 @@ main:
     conference: IEEE VIS, 2026.
     image: ./assets/img/VeriLLMed.png
     pdf: https://arxiv.org/pdf/2604.23356
+    resources:
+    - kind: video
+      label: Video
+      url: https://www.youtube.com/watch?v=wIstp4kS32A
     
   - title: "Navigating the Mirage: A Dual-Path Agentic Framework for Robust Misleading Chart Question Answering"
     authors: Yanjie Zhang, Yafei Li, <strong>Rui Sheng</strong>, Zixin Chen, Yanna Lin, Huamin Qu, Lei Chen, Yushi Sun

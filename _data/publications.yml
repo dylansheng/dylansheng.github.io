@@ -33,9 +33,9 @@ main:
     image: ./assets/img/MolecularCanvas.png
     pdf: https://arxiv.org/abs/2608.00393
     resources:
-    - kind: video
-      label: Video
-      url: video: https://www.youtube.com/watch?v=MOzOEyVhINI
+      - kind: video
+        label: Video
+        url: https://www.youtube.com/watch?v=MOzOEyVhINI
     
   - title: "CellPrism: A Visual Analytics System for Exploring AI-Driven Virtual Cells in Drug Discovery"
     authors: Chuhan Shi, Zijian Guo, Zelin Zang, Chengbo Zheng, Ding Ding, <strong>Rui Sheng*</strong>
@@ -44,9 +44,9 @@ main:
     image: ./assets/img/CellPrism.png
     pdf: https://arxiv.org/abs/2608.01669
     resources:
-    - kind: video
-      label: Video
-      url: https://www.youtube.com/watch?v=CRSSEcECC7U
+      - kind: video
+        label: Video
+        url: https://www.youtube.com/watch?v=CRSSEcECC7U
     
   - title: "VeriLLMed: Interactive Visual Debugging of Medical Large Language Models with Knowledge Graphs"
     authors: Yurui Xiang, Xingyi Mao, <strong>Rui Sheng</strong>, Zixin Chen, Zelin Zang, Yuyang Wu, Haipeng Zeng, Huamin Qu, Yushi Sun, Yanna Lin
@@ -55,9 +55,9 @@ main:
     image: ./assets/img/VeriLLMed.png
     pdf: https://arxiv.org/pdf/2604.23356
     resources:
-    - kind: video
-      label: Video
-      url: https://www.youtube.com/watch?v=wIstp4kS32A
+      - kind: video
+        label: Video
+        url: https://www.youtube.com/watch?v=wIstp4kS32A
     
   - title: "Navigating the Mirage: A Dual-Path Agentic Framework for Robust Misleading Chart Question Answering"
     authors: Yanjie Zhang, Yafei Li, <strong>Rui Sheng</strong>, Zixin Chen, Yanna Lin, Huamin Qu, Lei Chen, Yushi Sun
@@ -155,16 +155,22 @@ main:
     conference_short: UIST
     conference: ACM Symposium on User Interface Software and Technology (UIST), 2023.
     pdf: https://drive.google.com/file/d/14ZvchOkE34fnj5pX2yw1RF6M1nRGhDJE/view?usp=sharing
-    video: https://www.youtube.com/watch?v=GFYlJ9I9Go4
     image: ./assets/img/uistdemo23.jpg
+    resources:
+      - kind: video
+        label: Video
+        url: https://www.youtube.com/watch?v=GFYlJ9I9Go4
 
   - title: "Posts with no Response: The Island of Loneliness"
     authors: Junxiu Tang, <strong>Rui Sheng</strong>, Yifang Wang, Xinhuan Shu, Xiaojiao Chen, Tan Tang, Yingcai Wu
     conference_short: VISAP
     conference: IEEE VIS Arts Program <strong>(accepted in two tracks - Pictorial and Artwork)</strong>, 2023.
     pdf: https://wangyifang.top/static/media/vis23k-sub1032-i6.ea03e3b482a49b945996.pdf
-    video: https://wangyifang.top/static/media/video.c9ad132810478f771dd5.mp4
     image: ./assets/img/visap23.jpg
+    resources:
+      - kind: video
+        label: Video
+        url: https://wangyifang.top/static/media/video.c9ad132810478f771dd5.mp4
 
   - title: "Unsupervised Temporal Attention Summarization Model for User Created Videos"
     authors: Min Hu, Ruimin Hu, Xiaocheng Wang, <strong>Rui Sheng</strong>

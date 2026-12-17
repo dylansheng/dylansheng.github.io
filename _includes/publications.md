@@ -173,51 +173,117 @@
             </div>
 
 
-            <div class="links">
+            <div class="links publication-links" aria-label="Publication resources">
 
               {% if link.pdf %}
                 <a
                   href="{{ link.pdf }}"
-                  class="btn btn-sm z-depth-0"
-                  role="button"
+                  class="resource-link resource-link--pdf"
                   target="_blank"
-                  style="font-size: 12px;">
-                  PDF
+                  rel="noopener noreferrer">
+                  <i class="far fa-file-pdf" aria-hidden="true"></i>
+                  <span>PDF</span>
                 </a>
               {% endif %}
 
               {% if link.code %}
                 <a
                   href="{{ link.code }}"
-                  class="btn btn-sm z-depth-0"
-                  role="button"
+                  class="resource-link resource-link--code"
                   target="_blank"
-                  style="font-size: 12px;">
-                  Code
+                  rel="noopener noreferrer">
+                  <i class="fab fa-github" aria-hidden="true"></i>
+                  <span>Code</span>
                 </a>
               {% endif %}
 
               {% if link.page %}
                 <a
                   href="{{ link.page }}"
-                  class="btn btn-sm z-depth-0"
-                  role="button"
+                  class="resource-link resource-link--project"
                   target="_blank"
-                  style="font-size: 12px;">
-                  Project Page
+                  rel="noopener noreferrer">
+                  <i class="fas fa-globe" aria-hidden="true"></i>
+                  <span>Project Page</span>
+                </a>
+              {% endif %}
+
+              {% if link.data_site %}
+                <a
+                  href="{{ link.data_site }}"
+                  class="resource-link resource-link--data"
+                  target="_blank"
+                  rel="noopener noreferrer">
+                  <i class="fas fa-database" aria-hidden="true"></i>
+                  <span>Data Site</span>
+                </a>
+              {% endif %}
+
+              {% if link.demo %}
+                <a
+                  href="{{ link.demo }}"
+                  class="resource-link resource-link--demo"
+                  target="_blank"
+                  rel="noopener noreferrer">
+                  <i class="fas fa-play" aria-hidden="true"></i>
+                  <span>Demo</span>
                 </a>
               {% endif %}
 
               {% if link.bibtex %}
                 <a
                   href="{{ link.bibtex }}"
-                  class="btn btn-sm z-depth-0"
-                  role="button"
+                  class="resource-link resource-link--bibtex"
                   target="_blank"
-                  style="font-size: 12px;">
-                  BibTex
+                  rel="noopener noreferrer">
+                  <i class="fas fa-quote-right" aria-hidden="true"></i>
+                  <span>BibTeX</span>
                 </a>
               {% endif %}
+
+              {% comment %}
+                Optional custom resources. Example:
+                resources:
+                  - label: Slides
+                    url: https://example.com/slides
+                    kind: slides
+
+                Supported visual kinds include project, code, data, demo,
+                video, slides, poster, model, and bibtex. Any other value
+                uses the neutral default style.
+              {% endcomment %}
+              {% for resource in link.resources %}
+                {% assign resource_kind = resource.kind | default: "default" %}
+                <a
+                  href="{{ resource.url }}"
+                  class="resource-link resource-link--{{ resource_kind }}"
+                  target="_blank"
+                  rel="noopener noreferrer">
+                  {% case resource_kind %}
+                    {% when "project" %}
+                      <i class="fas fa-globe" aria-hidden="true"></i>
+                    {% when "code" %}
+                      <i class="fab fa-github" aria-hidden="true"></i>
+                    {% when "data" %}
+                      <i class="fas fa-database" aria-hidden="true"></i>
+                    {% when "demo" %}
+                      <i class="fas fa-play" aria-hidden="true"></i>
+                    {% when "video" %}
+                      <i class="fas fa-video" aria-hidden="true"></i>
+                    {% when "slides" %}
+                      <i class="fas fa-chalkboard" aria-hidden="true"></i>
+                    {% when "poster" %}
+                      <i class="far fa-image" aria-hidden="true"></i>
+                    {% when "model" %}
+                      <i class="fas fa-cube" aria-hidden="true"></i>
+                    {% when "bibtex" %}
+                      <i class="fas fa-quote-right" aria-hidden="true"></i>
+                    {% else %}
+                      <i class="fas fa-external-link-alt" aria-hidden="true"></i>
+                  {% endcase %}
+                  <span>{{ resource.label }}</span>
+                </a>
+              {% endfor %}
 
               {% if link.notes %}
                 <strong>

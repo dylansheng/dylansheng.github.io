@@ -1,4 +1,11 @@
 main:
+  - title: "Within the MDT Room: Situated in Multidisciplinary Team-Grounded Agent Debate for Clinical Diagnosis"
+    authors: Peng Kuai, Yukun Yang, Shaolun Ruan, Junchi Xu, Yanjie Zhang, Lin Zhang, Min Zhu, <strong>Rui Sheng*</strong>
+    conference_short: CHI
+    conference: ACM CHI, 2027. (Corresponding Author)
+    image: ./assets/img/MDTRoom.png
+    pdf: https://arxiv.org/pdf/2603.28393
+    
   - title: "The Personalization Mirage: How LLMs Fabricate User Profiles, and Why Self-Monitoring Misleads"
     authors: Yushi Sun, Yanjie Zhang, <strong>Rui Sheng*</strong>
     conference_short: AAAI

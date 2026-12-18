@@ -20,13 +20,6 @@ main:
     image: ./assets/img/InconLens.png
     pdf: https://arxiv.org/pdf/2603.28106
 
-  - title: "Within the MDT Room: Situated in Multidisciplinary Team-Grounded Agent Debate for Clinical Diagnosis"
-    authors: Peng Kuai, Yukun Yang, Shaolun Ruan, Junchi Xu, Yanjie Zhang, Lin Zhang, Min Zhu, <strong>Rui Sheng*</strong>
-    conference_short: Under review
-    conference: Under review. (Corresponding Author)
-    image: ./assets/img/MDTRoom.png
-    pdf: https://arxiv.org/pdf/2603.28393
-
   - title: "Fewer Clarifications, Better Code: Benchmarking Cross-Session Personalized Ambiguity Adaptation in Coding Assistants"
     authors: Zijian Xu, Wenshuo Zhang, Zisen Qin, <strong>Rui Sheng</strong>, Yushi Sun, Huamin Qu, Chuhan Shi
     conference_short: Under review

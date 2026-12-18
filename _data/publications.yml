@@ -79,6 +79,7 @@ main:
     conference: The ACM Conference on Human Factors in Computing Systems (CHI), 2026.
     image: ./assets/img/DiLLS.png
     pdf: https://arxiv.org/pdf/2602.05446
+    page: https://drive.google.com/file/d/1bP7_7I19zvTsmFWOTW0NTNCBjD75I_5v/view?usp=sharing
     
   - title: "Design Patterns of Human-AI Interfaces in Healthcare"
     authors: <strong>Rui Sheng</strong>, Chuhan Shi, Sobhan Lotfi, Shiyi Liu, Adam Perer, Huamin Qu, Furui Cheng
@@ -107,6 +108,7 @@ main:
     conference_short: EMNLP
     conference: ACL Empirical Methods in Natural Language Processing (EMNLP, main), 2025, (🏅<span style="color:red">Oral, top 5%</span>).
     pdf: https://arxiv.org/pdf/2503.18172
+    data_site: https://github.com/CinderD/MisleadingChartQA
     
   - title: "TrialCompass: Visual Analytics for Enhancing the Eligibility Criteria Design of Clinical Trials"
     authors: <strong>Rui Sheng</strong>, Xingbo Wang, Jiachen Wang, Xiaofu Jin, Zhonghua Sheng, Zhenxing Xu, Suraj Rajendran, Huamin Qu, Fei Wang
@@ -142,6 +144,7 @@ main:
     conference: Campbell Systematic Reviews, 2025.
     pdf: https://arxiv.org/pdf/2404.13765
     image: ./assets/img/underreview1.png
+    code: https://github.com/xingbow/SciDaEx
 
   - title: "Empowering Multimodal Analysis with Visualization: A Survey"
     authors: Jiachen Wang, Zikun Deng, Dazhen Deng, Xingbo Wang, <strong>Rui Sheng</strong>, Yi Cai, Huamin Qu.

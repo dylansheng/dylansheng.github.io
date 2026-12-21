@@ -45,10 +45,12 @@ My research develops human-centered AI and visual analytics for biomedical disco
 </div>
 
 ## News
-- **[Dec 1, 2026]**: My two corresponding papers ([1] The Personalization Mirage: How LLMs Fabricate User Profiles, and Why Self-Monitoring Misleads; [2] Are LLMs Ready for Scientific Discovery? A Capability-Oriented Benchmark for AI Scientists) have been accepted for AAAI 2027! Congrats teams!
-- **[Sept 22, 2026]**: Our paper (Are Agents Ready to Teach? A Multi-Stage Benchmark for Real-World Teaching Workflows) has been accepted for NeurIPS 2026! Congrats team!
+- **[Dec 17, 2026]**: My corresponding paper (Within the MDT Room) has been accepted for CHI 2027 (CCF-A)! Congrats teams!
+- **[Dec 15, 2026]**: My corresponding paper (CellDecipher) have been accepted for the Pvis-TVCG track 2027 (CCF-A)! Congrats teams!
+- **[Dec 1, 2026]**: My two corresponding papers ([1] The Personalization Mirage: How LLMs Fabricate User Profiles, and Why Self-Monitoring Misleads; [2] Are LLMs Ready for Scientific Discovery? A Capability-Oriented Benchmark for AI Scientists) have been accepted for AAAI 2027 (CCF-A)! Congrats teams!
+- **[Sept 22, 2026]**: Our paper (Are Agents Ready to Teach? A Multi-Stage Benchmark for Real-World Teaching Workflows) has been accepted for NeurIPS 2026 (CCF-A)! Congrats team!
 - **[Sept 22, 2026]**: 🏅 Our paper (CellPrism) won the IEEE VIS'26 Best Paper Award. Congrats team (Independent corresponding author)!
-- **[July, 2026]**: Our two papers (CellPrism and VeriLLMed) have been accepted for IEEE VIS 2026! Congrats to the two amazing teams! I am the corresponding author of CellPrism.
+- **[July, 2026]**: Our two papers (CellPrism and VeriLLMed) have been accepted for IEEE VIS 2026 (CCF-A)! Congrats to the two amazing teams! I am the corresponding author of CellPrism.
 - **[July, 2026]**: Our paper (Navigating the Mirage: A Dual-Path Agentic Framework for Robust Misleading Chart Question Answering) has been accepted for ACM MM 2026! Congrats team!
 - **[Feb, 2026]**: I have started my visiting journey at the THUNLP Group, Tsinghua University, collaborating with [Prof. Yang Liu](https://nlp.csai.tsinghua.edu.cn/~ly/), who is the Dean of the Institute for AI Industry Research (AIR)!
 - **[Jan, 2026]**: Our paper (StoryLensEdu) has been accepted for IEEE PacificVis! This paper is a collaborative effort with TrumpTech (Company), and I am honored to serve as the corresponding author.

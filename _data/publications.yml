@@ -16,6 +16,10 @@ main:
     conference: ACM CHI, 2027. (Corresponding Author)
     image: ./assets/img/MDTRoom.png
     pdf: https://arxiv.org/pdf/2603.28393
+    resources:
+      - kind: video
+        label: Video
+        url: https://drive.google.com/file/d/1GkTymxJ2WpIaoEQjmE1W6CAD3zNu9tdU/view?usp=sharing
     
   - title: "The Personalization Mirage: How LLMs Fabricate User Profiles, and Why Self-Monitoring Misleads"
     authors: Yushi Sun, Yanjie Zhang, <strong>Rui Sheng*</strong>

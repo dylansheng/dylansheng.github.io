@@ -1,4 +1,15 @@
 main:
+  - title: "CellDecipher: Visual Analytics for Supporting Human–LLM Collaboration in Cell Type Annotation"
+    authors: Junchi Xu, Qipeng Wang, Yang Ouyang, Yushi Sun, Zelin Zang, Ziyi Deng, Yimeng Wang, Yinjie Zhou, <strong>Rui Sheng*</strong>, Min Zhu*
+    conference_short: TVCG
+    conference: Pacific VIS - TVCG track, 2027. (Corresponding Author)
+    image: ./assets/img/CellDecipher.png
+    pdf: https://drive.google.com/file/d/18YbPUUdxC5-keuxrXVPYBKtUNixh_MFz/view?usp=sharing
+    resources:
+      - kind: video
+        label: Video
+        url: https://drive.google.com/file/d/1c--ovIYSNBBUyOv6ba5X81Jexw-3xRA5/view?usp=sharing
+    
   - title: "Within the MDT Room: Situated in Multidisciplinary Team-Grounded Agent Debate for Clinical Diagnosis"
     authors: Peng Kuai, Yukun Yang, Shaolun Ruan, Junchi Xu, Yanjie Zhang, Lin Zhang, Min Zhu, <strong>Rui Sheng*</strong>
     conference_short: CHI

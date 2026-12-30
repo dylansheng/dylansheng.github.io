@@ -137,7 +137,7 @@ main:
     conference_short: VIS
     conference: IEEE VIS, 2025.
     image: ./assets/img/TrialCompass.png
-    pdf: https://arxiv.org/pdf/2507.12298
+    pdf: https://arxiv.org/abs/2507.12298v2
 
   - title: "Qualitative Study for LLM-assisted Design Study Process: Strategies, Challenges, and Roles"
     authors: Shaolun Ruan, <strong>Rui Sheng</strong>, Xiaolin Wen, Jiachen Wang, Tianyi Zhang, Yong Wang, Tim Dwyer, Jiannan Li

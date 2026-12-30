@@ -115,7 +115,7 @@ main:
     conference_short: TVCG
     conference: IEEE Transactions on Visualization and Computer Graphics (TVCG), 2025.
     image: ./assets/img/cellscout.png
-    pdf: assets/files/CellScout.pdf
+    pdf: https://arxiv.org/abs/2512.03485v2
     
   - title: "EMINDS: Understanding User Behavior Progression for Mental Health Exploration on Social Media"
     authors: <strong>Rui Sheng</strong>, Yifang Wang, Xingbo Wang, Shun Dai, Qingyu Guo, Tai-Quan Peng, Huamin Qu, Dongyu Liu
